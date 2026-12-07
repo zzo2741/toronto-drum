@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://내도메인주소/sitemap.xml
+Sitemap: https://toronto-drum.dlwnstmd.workers.dev/sitemap.xml
